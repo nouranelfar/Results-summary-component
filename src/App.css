@@ -1,3 +1,31 @@
+.loading {
+  border: var(--Light-lavender) 0.3em solid;
+  border-right: var(--Violet-blue) 0.3em solid;
+  border-radius: 50%;
+  height: 2.3em;
+  width: 2.3em;
+  animation: move 1s infinite linear;
+  align-self: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+@keyframes move {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.error {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: var(--Light-red);
+}
+
 main {
   height: 100vh;
 }
@@ -69,6 +97,7 @@ main {
 }
 .section_two .summary-item .summary-item-header {
   display: flex;
+  align-items: center;
   gap: 0.5em;
 }
 .section_two .summary-item p {
