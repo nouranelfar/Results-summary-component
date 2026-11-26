@@ -191,6 +191,10 @@ main{
             background: linear-gradient(var(--Violet-blue) ,var(--Cobalt-blue));
         }
 
+        &:focus{
+            cursor: wait;
+        }
+
         &:hover{
             animation: btnAnimation .3s ease-in-out forwards;
         }

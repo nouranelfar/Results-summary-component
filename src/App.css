@@ -166,6 +166,9 @@ main {
 .section_two .continue:hover, .section_two .continue:focus {
   background: linear-gradient(var(--Violet-blue), var(--Cobalt-blue));
 }
+.section_two .continue:focus {
+  cursor: wait;
+}
 .section_two .continue:hover {
   animation: btnAnimation 0.3s ease-in-out forwards;
 }
